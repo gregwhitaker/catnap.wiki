@@ -1,2 +1,2 @@
-* Getting Started for Spring
-* Getting Started for JAX-RS
+* Getting Started with Spring
+* Getting Started with JAX-RS
