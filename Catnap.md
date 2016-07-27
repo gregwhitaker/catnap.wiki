@@ -62,7 +62,7 @@ Catnap works at the view / response rendering layer of your application by forci
 
 Catnap does not modify your returned response objects so your internal caching strategy does not need to be changed.  You can return full resource representations to Catnap, from cache, and Catnap will modify the response according to the query when it serializes the response to the wire.
 
-![catnap_flow](docs/images/catnap_flow.png)
+![catnap flow](https://github.com/gregwhitaker/catnap/blob/master/docs/images/catnap_flow.png)
 
 **Response Rendering Steps:**
 
