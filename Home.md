@@ -7,6 +7,11 @@ Catnap supports partial responses in the following web frameworks:
 * RESTEasy
 * Jersey
 
+##Table of Contents
+
+* What is a partial response?
+* How does Catnap work?
+
 ##What is a partial response?
 By default, the server will send back the full representation of a rest resource for every request.  Partial responses let you request only the elements you are interested in, instead of the full resource representation.  This allows your client application to avoid transferring, parsing, and storing unneeded fields, so you can utilize network and memory resources more efficiently.
 
