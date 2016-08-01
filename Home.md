@@ -9,7 +9,7 @@ Catnap supports partial responses in the following web frameworks:
 
 ##Table of Contents
 
-* What is a partial response?
+* [What is a Partial Response?]()
 * How does Catnap work?
 
 ##What is a partial response?
