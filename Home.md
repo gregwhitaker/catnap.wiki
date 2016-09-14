@@ -3,7 +3,7 @@ Catnap is a framework for supporting partial JSON and JSONP responses in RESTful
 Catnap supports partial responses in the following web frameworks:
 
 * Spring Boot
-* SpringMVC
+* Spring MVC
 * RESTEasy
 * Jersey
 
