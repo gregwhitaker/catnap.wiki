@@ -15,3 +15,4 @@ Catnap supports partial responses in the following web frameworks:
    * [Spring Boot](https://github.com/gregwhitaker/catnap/wiki/Catnap-with-Spring-Boot)
    * [Spring MVC](https://github.com/gregwhitaker/catnap/wiki/Catnap-with-Spring-MVC)
    * [JAX-RS](https://github.com/gregwhitaker/catnap/wiki/Catnap-with-JAXRS)
+* [Catnap Query Language Reference](https://github.com/gregwhitaker/catnap/wiki/Catnap-Query-Language-Reference)
