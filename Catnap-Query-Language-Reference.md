@@ -8,7 +8,7 @@ CQL supports simple field selection and more elaborate logic-based selection exp
    * [Fields](https://github.com/gregwhitaker/catnap/wiki/Catnap-Query-Language-Reference#fields)
    * [Nested Fields](https://github.com/gregwhitaker/catnap/wiki/Catnap-Query-Language-Reference#nested-fields)
    * [Nested Fields of Collections](https://github.com/gregwhitaker/catnap/wiki/Catnap-Query-Language-Reference#nested-fields-of-collections)
-   * [Nested Fields of Arbitrary Depth]()
+   * [Nested Fields of Arbitrary Depth](https://github.com/gregwhitaker/catnap/wiki/Catnap-Query-Language-Reference#nested-fields-of-arbitrary-depth)
 * [Expressions](https://github.com/gregwhitaker/catnap/wiki/Catnap-Query-Language-Reference#expressions)
 
 ##Anatomy of a Catnap Query
@@ -21,5 +21,7 @@ Field selectors allow you to tell Catnap what fields you are interested in and C
 ###Nested Fields
 
 ###Nested Fields of Collections
+
+###Nested Fields of Arbitrary Depth
 
 ##Expressions
