@@ -18,6 +18,10 @@ Catnap queries are composed of two types of elements:
 * **Selectors** - Tells Catnap the name of the fields to return and in which order.
 * **Expressions** - Allows the user to specify logic that Catnap will evaluate when determining whether or not to return a particular field.
 
+```
+https://www.catnap.it/products/12345/details?fields=name,prices(list),images(url)[sortOrder>1]
+```
+
 ##Selectors
 Selectors allow you to tell Catnap what fields you are interested in and Catnap will return only those fields in the response. Field selectors are the simplest form of query parameters in CQL, consisting only of a comma-separated list of field names on the response object.
 
