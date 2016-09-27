@@ -19,7 +19,7 @@ Catnap queries are composed of two types of elements:
 * **Expressions** - Allows the user to specify logic that Catnap will evaluate when determining whether or not to return a particular field.
 
 ```
-https://www.catnap.it/products/12345/details?fields=name,prices(list),images(url)[sortOrder>1]
+https://www.catnap.it/products/12345/details?fields=name,images(url)[sortOrder>1]
 ```
 
 ##Selectors
