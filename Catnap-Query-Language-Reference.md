@@ -5,9 +5,10 @@ CQL supports simple field selection and more elaborate logic-based selection exp
 ##Table of Contents
 * [Anatomy of a Catnap Query](https://github.com/gregwhitaker/catnap/wiki/Catnap-Query-Language-Reference#anatomy-of-a-catnap-query)
 * [Field Selectors](https://github.com/gregwhitaker/catnap/wiki/Catnap-Query-Language-Reference#field-selectors)
-   * [Selecting Fields](https://github.com/gregwhitaker/catnap/wiki/Catnap-Query-Language-Reference#selecting-fields)
-   * [Selecting Nested Fields](https://github.com/gregwhitaker/catnap/wiki/Catnap-Query-Language-Reference#selecting-nested-fields)
-   * [Selecting Nested Fields of Collections](https://github.com/gregwhitaker/catnap/wiki/Catnap-Query-Language-Reference#selecting-nested-fields-of-collections)
+   * [Fields](https://github.com/gregwhitaker/catnap/wiki/Catnap-Query-Language-Reference#fields)
+   * [Nested Fields](https://github.com/gregwhitaker/catnap/wiki/Catnap-Query-Language-Reference#nested-fields)
+   * [Nested Fields of Collections](https://github.com/gregwhitaker/catnap/wiki/Catnap-Query-Language-Reference#nested-fields-of-collections)
+   * [Nested Fields of Arbitrary Depth]()
 * [Expressions](https://github.com/gregwhitaker/catnap/wiki/Catnap-Query-Language-Reference#expressions)
 
 ##Anatomy of a Catnap Query
