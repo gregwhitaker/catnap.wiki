@@ -34,3 +34,14 @@ Selectors allow you to tell Catnap what fields you are interested in and Catnap 
 ###Nested Fields of Arbitrary Depth
 
 ##Expressions
+
+###Equality
+
+| Operator | Example | Description |
+| -------- | ------- | ----------- |
+| = | *{field}*=*{value}* | Return the selection if field's value is equal to value. |
+| = | *{field}*!=*{value}* | Return the selection if field's value is not equal to value. |
+| = | *{field}*<*{value}* | Return the selection if field's value is less than value. |
+| = | *{field}*>*{value}* | Return the selection if field's value is greater than value. |
+| = | *{field}*<=*{value}* | Return the selection if field's value is less than or equal to value. |
+| = | *{field}*>=*{value}* | Return the selection if field's value is greater than or equal to value. |
