@@ -35,6 +35,7 @@ Selectors allow you to tell Catnap what fields you are interested in and Catnap 
 ###Nested Fields of Arbitrary Depth
 
 ##Expressions
+You can use expressions with fields or sub-fields. The condition must evaluate to true for the selected field to be included in the results. If there is no field condition, then all fields of the selected type are included. Expressions are always nested within square brackets.
 
 ###Equality
 The equality expressions give you the ability to only select fields in the event that a specified field value is: equal to, not equal to, less than, greater than, less than or equal to, or greater than or equal to a specified value.
