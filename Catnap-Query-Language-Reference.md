@@ -13,7 +13,7 @@ CQL supports simple field selection and more elaborate logic-based selection exp
 
 ##Anatomy of a Catnap Query
 
-##Selectors
+##Selector Usage
 Selectors allow you to tell Catnap what fields you are interested in and Catnap will return only those fields in the response. Field selectors are the simplest form of query parameters in CQL, consisting only of a comma-separated list of field names on the response object.
 
 ###Fields
@@ -24,4 +24,4 @@ Selectors allow you to tell Catnap what fields you are interested in and Catnap 
 
 ###Nested Fields of Arbitrary Depth
 
-##Expressions
+##Expression Usage
