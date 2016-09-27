@@ -26,6 +26,8 @@ https://www.catnap.it/products/12345/details?fields=name,images(url)[sortOrder>1
 
 ```
 
+![](https://github.com/gregwhitaker/catnap/blob/master/docs/images/queryanatomy.png)
+
 ##Selectors
 Selectors allow you to tell Catnap what fields you are interested in and Catnap will return only those fields in the response. Field selectors are the simplest form of query parameters in CQL, consisting only of a comma-separated list of field names on the response object.
 
