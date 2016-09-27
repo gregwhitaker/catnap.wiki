@@ -11,6 +11,7 @@ CQL supports simple field selection and more elaborate logic-based selection exp
    * [Nested Fields of Arbitrary Depth](https://github.com/gregwhitaker/catnap/wiki/Catnap-Query-Language-Reference#nested-fields-of-arbitrary-depth)
 * [Expressions](https://github.com/gregwhitaker/catnap/wiki/Catnap-Query-Language-Reference#expressions)
    * [Equality](https://github.com/gregwhitaker/catnap/wiki/Catnap-Query-Language-Reference#equality)
+   * [Logical](https://github.com/gregwhitaker/catnap/wiki/Catnap-Query-Language-Reference#logical)
 
 ##Anatomy of a Catnap Query
 Catnap queries are specially formatted strings supplied to a Catnap enabled service via a query parameter (by default the query parameter name is `fields`).
@@ -49,3 +50,6 @@ The equality expressions give you the ability to only select fields in the event
 | > | *{field}*>*{value}* | Return the selection if field's value is greater than value. |
 | <= | *{field}*<=*{value}* | Return the selection if field's value is less than or equal to value. |
 | >= | *{field}*>=*{value}* | Return the selection if field's value is greater than or equal to value. |
+
+###Logical
+*The logical operators "and", "or", and "not" will be available in a future release of Catnap.*
