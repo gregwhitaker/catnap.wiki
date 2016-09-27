@@ -18,7 +18,7 @@ Catnap queries are specially formatted strings supplied to a Catnap enabled serv
 
 Catnap queries are composed of two types of elements:
 * **Selectors** - Tells Catnap the name of the fields to return and in which order.
-* **Expressions** - Allows the user to specify logic that Catnap will evaluate when determining whether or not to return a particular field.
+* **Expressions** - Allows the user to specify logic that Catnap will evaluate when determining whether or not a selector will return a particular field.
 
 ![](https://github.com/gregwhitaker/catnap/blob/master/docs/images/queryanatomy.png)
 
