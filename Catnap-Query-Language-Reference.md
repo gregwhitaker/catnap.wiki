@@ -14,6 +14,8 @@ CQL supports simple field selection and more elaborate logic-based selection exp
 ##Anatomy of a Catnap Query
 Catnap queries are specially formatted strings supplied to a Catnap enabled service via a query parameter (by default the query parameter name is `fields`).
 
+![](https://github.com/gregwhitaker/catnap/blob/master/docs/images/query.png)
+
 Catnap queries are composed of two types of elements:
 * **Selectors** - Tells Catnap the name of the fields to return and in which order.
 * **Expressions** - Allows the user to specify logic that Catnap will evaluate when determining whether or not to return a particular field.
