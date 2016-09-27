@@ -10,6 +10,7 @@ CQL supports simple field selection and more elaborate logic-based selection exp
    * [Nested Fields of Collections](https://github.com/gregwhitaker/catnap/wiki/Catnap-Query-Language-Reference#nested-fields-of-collections)
    * [Nested Fields of Arbitrary Depth](https://github.com/gregwhitaker/catnap/wiki/Catnap-Query-Language-Reference#nested-fields-of-arbitrary-depth)
 * [Expressions](https://github.com/gregwhitaker/catnap/wiki/Catnap-Query-Language-Reference#expressions)
+   * [Equality](https://github.com/gregwhitaker/catnap/wiki/Catnap-Query-Language-Reference#equality)
 
 ##Anatomy of a Catnap Query
 Catnap queries are specially formatted strings supplied to a Catnap enabled service via a query parameter (by default the query parameter name is `fields`).
