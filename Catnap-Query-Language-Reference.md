@@ -39,7 +39,7 @@ Selectors allow you to tell Catnap what fields you are interested in and Catnap 
 ###Equality
 The equality expressions give you the ability to only select fields in the event that a specified field value is: equal to, not equal to, less than, greater than, less than or equal to, or greater than or equal to a specified value.
 
-###Supported Operations
+####Supported Operations
 | Operator | Example | Description |
 | :---: | :---: | ----------- |
 | = | *{field}*=*{value}* | Return the selection if field's value is equal to value. |
