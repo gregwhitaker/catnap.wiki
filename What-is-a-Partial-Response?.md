@@ -6,7 +6,7 @@ For example, take the two responses below.  Both are requests for the same resou
 *	List Price
 *	Image Url for Thumbnail Images Only
 
-###Full Resource Representation
+### Full Resource Representation
 [https://www.catnap.it/products/12345/details](https://catnap-springboot-sample.herokuapp.com/products/12345/details)
 
 	{
@@ -32,7 +32,7 @@ For example, take the two responses below.  Both are requests for the same resou
 	   ]
 	}
 	
-###Partial Resource Representation
+### Partial Resource Representation
 [https://www.catnap.it/products/12345/details?fields=name,prices(list),images(url)[size=thumbnail]](https://catnap-springboot-sample.herokuapp.com/products/12345/details?fields=name,prices(list),images(url)[size=thumbnail])
 
 	{
