@@ -7,7 +7,7 @@ Catnap supports partial responses in the following web frameworks:
 * RESTEasy
 * Jersey
 
-##Table of Contents
+## Table of Contents
 
 * [What is a Partial Response?](https://github.com/gregwhitaker/catnap/wiki/What-is-a-Partial-Response%3F)
 * [How Does Catnap Work?](https://github.com/gregwhitaker/catnap/wiki/How-Does-Catnap-Work%3F)
