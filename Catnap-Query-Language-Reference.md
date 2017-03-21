@@ -2,7 +2,7 @@ The Catnap Query Language, CQL, is a simple, url-safe, expression language that 
 
 CQL supports simple field selection and more elaborate logic-based selection expressions.
 
-##Table of Contents
+## Table of Contents
 * [Anatomy of a Catnap Query](https://github.com/gregwhitaker/catnap/wiki/Catnap-Query-Language-Reference#anatomy-of-a-catnap-query)
 * [Selectors](https://github.com/gregwhitaker/catnap/wiki/Catnap-Query-Language-Reference#selectors)
    * [Fields](https://github.com/gregwhitaker/catnap/wiki/Catnap-Query-Language-Reference#fields)
@@ -13,7 +13,7 @@ CQL supports simple field selection and more elaborate logic-based selection exp
    * [Equality](https://github.com/gregwhitaker/catnap/wiki/Catnap-Query-Language-Reference#equality)
    * [Logical](https://github.com/gregwhitaker/catnap/wiki/Catnap-Query-Language-Reference#logical)
 
-##Anatomy of a Catnap Query
+## Anatomy of a Catnap Query
 Catnap queries are specially formatted strings supplied to a Catnap enabled service via a query parameter (by default the query parameter name is `fields`).
 
 ![](https://github.com/gregwhitaker/catnap/blob/master/docs/images/query.png)
@@ -24,28 +24,28 @@ Catnap queries are composed of two types of elements:
 
 ![](https://github.com/gregwhitaker/catnap/blob/master/docs/images/queryanatomy.png)
 
-##Selectors
+## Selectors
 Selectors allow you to tell Catnap what fields you are interested in and Catnap will return only those fields in the response. Field selectors are the simplest form of query parameters in CQL, consisting only of a comma-separated list of field names on the response object.
 
-###Fields
+### Fields
 TBD: Add Example
 
-###Nested Fields
+### Nested Fields
 TBD: Add Example
 
-###Nested Fields of Collections
+### Nested Fields of Collections
 TBD: Add Example
 
-###Nested Fields of Arbitrary Depth
+### Nested Fields of Arbitrary Depth
 TBD: Add Example
 
-##Expressions
+## Expressions
 You can use expressions with fields or sub-fields. The condition must evaluate to true for the selected field to be included in the results. If there is no field condition, then all fields of the selected type are included. Expressions are always nested within square brackets.
 
-###Equality
+### Equality
 The equality expressions give you the ability to only select fields in the event that a specified field value is: equal to, not equal to, less than, greater than, less than or equal to, or greater than or equal to a specified value.
 
-####Supported Operations
+#### Supported Operations
 | Operator | Example | Description |
 | :---: | :---: | ----------- |
 | = | *{field}*=*{value}* | Return the selection if field's value is equal to value. |
@@ -55,5 +55,5 @@ The equality expressions give you the ability to only select fields in the event
 | <= | *{field}*<=*{value}* | Return the selection if field's value is less than or equal to value. |
 | >= | *{field}*>=*{value}* | Return the selection if field's value is greater than or equal to value. |
 
-###Logical
+### Logical
 *The logical operators "and", "or", and "not" will be available in a future release of Catnap.*
