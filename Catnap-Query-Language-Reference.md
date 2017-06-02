@@ -31,11 +31,27 @@ Selectors allow you to tell Catnap what fields you are interested in and Catnap 
 
 #### Full Response
 
-     { 
-       "id": "14425",
-       "name": "Product 14425",
-       "active": true,
-       "startDate": 1389395825886
+     {
+       "id": "12345",
+       "name": "Product 1",
+       "prices": {
+         "list": "$120.00",
+         "sale": "89.99"
+       },
+       "images": [
+         {
+           "sortOrder": 1,
+           "url": "https://catnap-springboot-sample.herokuapp.com\/12345-primary.png",
+           "alt": "Product 1",
+           "size": "primary"
+         },
+         {
+           "sortOrder": 2,
+           "url": "https://catnap-springboot-sample.herokuapp.com\/12345-thumbnail.png",
+           "alt": "Product 1",
+           "size": "thumbnail"
+         }
+       ]
      }
 
 #### Partial Response
