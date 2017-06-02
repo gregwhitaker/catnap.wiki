@@ -59,7 +59,7 @@ Url: [https://www.catnap.it/products/12345/details](https://catnap-springboot-sa
 Url: [https://www.catnap.it/products/12345/details?fields=name](https://catnap-springboot-sample.herokuapp.com/products/12345/details?fields=name)
 
      { 
-       "name": "Product 14425"
+       "name": "Product 1"
      }
 
 ### Nested Fields
