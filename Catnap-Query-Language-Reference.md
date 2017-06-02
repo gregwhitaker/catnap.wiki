@@ -30,6 +30,7 @@ Selectors allow you to tell Catnap what fields you are interested in and Catnap 
 ### Fields
 
 #### Full Response
+Url: [https://www.catnap.it/products/12345/details](https://catnap-springboot-sample.herokuapp.com/products/12345/details)
 
      {
        "id": "12345",
@@ -55,6 +56,7 @@ Selectors allow you to tell Catnap what fields you are interested in and Catnap 
      }
 
 #### Partial Response
+Url: [https://www.catnap.it/products/12345/details?fields=name](https://catnap-springboot-sample.herokuapp.com/products/12345/details?fields=name)
 
      { 
        "name": "Product 14425"
