@@ -59,6 +59,8 @@ As you can see the response contains information on the identity of the product 
 ### Fields
 Field selectors are the simplest form of query parameters in CQL, consisting only of a comma-separated list of field names on the response object.
 
+     fields={field 1},{field 2},...{field n}
+
 #### Example
 In the example below assume that the service is returning the Full Response on top, but you are only interested in the `id` and `name` fields.
 
