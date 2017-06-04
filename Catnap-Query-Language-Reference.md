@@ -62,8 +62,6 @@ Field selectors are the simplest form of query parameters in CQL, consisting onl
      fields={field 1},{field 2},...{field n}
 
 #### Example
-In the example below assume that the service is returning the Full Response on top, but you are only interested in the `id` and `name` fields.
-
 In the example below assume that we are only interested in returning the `id` and the `name` of the product.
 
 Url: [https://www.catnap.it/products/12345/details?fields=id,name](https://catnap-springboot-sample.herokuapp.com/products/12345/details?fields=id,name)
