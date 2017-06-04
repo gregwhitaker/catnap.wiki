@@ -118,7 +118,11 @@ Url: [https://www.catnap.it/products/12345/details?fields=name,images(sortOrder,
     }
 
 ### Sub-Fields of Arbitrary Depth
-TBD: Add Example
+Sub-Field selectors support selecting fields at arbitrary depths within an object hierarchy.
+
+    fields={field 1}({sub-field 1}({sub-sub-field1},...{sub-sub-fieldn}))
+
+#### Example
 
 ## Expressions
 You can use expressions with fields or sub-fields. The condition must evaluate to true for the selected field to be included in the results. If there is no field condition, then all fields of the selected type are included. Expressions are always nested within square brackets.
