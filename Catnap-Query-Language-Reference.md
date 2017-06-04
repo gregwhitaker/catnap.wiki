@@ -83,6 +83,8 @@ In the example below assume that we are only interested in returning the name an
 
 As you can see in the data returned from the service, list price is a field named `list` nested within the `prices` object.
 
+Url: [https://www.catnap.it/products/12345/details?fields=name,prices(list)](https://catnap-springboot-sample.herokuapp.com/products/12345/details?fields=name,prices(list))
+
 ### Sub-Fields of Collections
 TBD: Add Example
 
