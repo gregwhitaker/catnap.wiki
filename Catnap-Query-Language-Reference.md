@@ -57,7 +57,7 @@ Url: [https://www.catnap.it/products/12345/details](https://catnap-springboot-sa
      }
 
 #### Partial Response
-Url: [https://www.catnap.it/products/12345/details?fields=name](https://catnap-springboot-sample.herokuapp.com/products/12345/details?fields=id,name)
+Url: [https://www.catnap.it/products/12345/details?fields=id,name](https://catnap-springboot-sample.herokuapp.com/products/12345/details?fields=id,name)
 
      { 
        "id": "12345",
