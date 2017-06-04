@@ -103,6 +103,17 @@ In the example below assume that we are only interested in returning the `name` 
 
 Url: [https://www.catnap.it/products/12345/details?fields=name,images(sortOrder,url)](https://catnap-springboot-sample.herokuapp.com/products/12345/details?fields=name,images(sortOrder,url))
 
+    {
+      "name" : "Product 1",
+      "images" : [ {
+        "sortOrder" : 1,
+        "url" : "https://catnap-springboot-sample.herokuapp.com/12345-primary.png"
+      }, {
+        "sortOrder" : 2,
+        "url" : "https://catnap-springboot-sample.herokuapp.com/12345-thumbnail.png"
+      } ]
+    }
+
 ### Sub-Fields of Arbitrary Depth
 TBD: Add Example
 
