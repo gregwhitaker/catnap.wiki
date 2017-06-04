@@ -6,9 +6,9 @@ CQL supports simple field selection and more elaborate logic-based selection exp
 * [Anatomy of a Catnap Query](https://github.com/gregwhitaker/catnap/wiki/Catnap-Query-Language-Reference#anatomy-of-a-catnap-query)
 * [Selectors](https://github.com/gregwhitaker/catnap/wiki/Catnap-Query-Language-Reference#selectors)
    * [Fields](https://github.com/gregwhitaker/catnap/wiki/Catnap-Query-Language-Reference#fields)
-   * [Nested Fields](https://github.com/gregwhitaker/catnap/wiki/Catnap-Query-Language-Reference#nested-fields)
-   * [Nested Fields of Collections](https://github.com/gregwhitaker/catnap/wiki/Catnap-Query-Language-Reference#nested-fields-of-collections)
-   * [Nested Fields of Arbitrary Depth](https://github.com/gregwhitaker/catnap/wiki/Catnap-Query-Language-Reference#nested-fields-of-arbitrary-depth)
+   * [Nested Fields](https://github.com/gregwhitaker/catnap/wiki/Catnap-Query-Language-Reference#sub-fields)
+   * [Nested Fields of Collections](https://github.com/gregwhitaker/catnap/wiki/Catnap-Query-Language-Reference#sub-fields-of-collections)
+   * [Nested Fields of Arbitrary Depth](https://github.com/gregwhitaker/catnap/wiki/Catnap-Query-Language-Reference#sub-fields-of-arbitrary-depth)
 * [Expressions](https://github.com/gregwhitaker/catnap/wiki/Catnap-Query-Language-Reference#expressions)
    * [Equality](https://github.com/gregwhitaker/catnap/wiki/Catnap-Query-Language-Reference#equality)
    * [Logical](https://github.com/gregwhitaker/catnap/wiki/Catnap-Query-Language-Reference#logical)
@@ -113,7 +113,7 @@ Url: [https://www.catnap.it/products/12345/details?fields=name,images(sortOrder,
         {
           "sortOrder" : 2,
           "url" : "https://catnap-springboot-sample.herokuapp.com/12345-thumbnail.png"
-        } 
+        }
       ]
     }
 
