@@ -29,13 +29,6 @@ Selectors allow you to tell Catnap what fields you are interested in and Catnap 
 
 For all of the examples below, let's assume that we have a product information service for an e-commerce site that returns the following Full Representation of a product we offer for sale.
 
-
-
-### Fields
-Field selectors are the simplest form of query parameters in CQL, consisting only of a comma-separated list of field names on the response object.
-
-In the example below assume that the service is returning the Full Response on top, but you are only interested in the `id` and `name` fields.
-
 #### Full Response
 Url: [https://www.catnap.it/products/12345/details](https://catnap-springboot-sample.herokuapp.com/products/12345/details)
 
@@ -63,6 +56,11 @@ Url: [https://www.catnap.it/products/12345/details](https://catnap-springboot-sa
      }
 
 As you can see the response contains information on the identity of the product as well as pricing information and product imagery.
+
+### Fields
+Field selectors are the simplest form of query parameters in CQL, consisting only of a comma-separated list of field names on the response object.
+
+In the example below assume that the service is returning the Full Response on top, but you are only interested in the `id` and `name` fields.
 
 #### Partial Response
 Url: [https://www.catnap.it/products/12345/details?fields=id,name](https://catnap-springboot-sample.herokuapp.com/products/12345/details?fields=id,name)
