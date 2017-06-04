@@ -25,9 +25,11 @@ Catnap queries are composed of two types of elements:
 ![](https://github.com/gregwhitaker/catnap/blob/master/docs/images/queryanatomy.png)
 
 ## Selectors
-Selectors allow you to tell Catnap what fields you are interested in and Catnap will return only those fields in the response. Field selectors are the simplest form of query parameters in CQL, consisting only of a comma-separated list of field names on the response object.
+Selectors allow you to tell Catnap what fields you are interested in and Catnap will return only those fields in the response.
 
 ### Fields
+Field selectors are the simplest form of query parameters in CQL, consisting only of a comma-separated list of field names on the response object.
+
 In the example below assume that the service is returning the Full Representation on top, but you are only interested in the `id` and `name` fields.
 
 #### Full Response
