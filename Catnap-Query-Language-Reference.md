@@ -101,7 +101,7 @@ Just as you can select Sub-Fields within nested objects you can select sub-field
 In the example below assume that we are only interested in returning the `name` of the product and the `sortOrder` and
 `url` of all images within the images collection.
 
-Url: [https://www.catnap.it/products/12345/details?fields=name,images(sortOrder,url)](https://catnap-springboot-sample.herokuapp.com/products/12345/details?fields=name,prices(sortOrder,url))
+Url: [https://www.catnap.it/products/12345/details?fields=name,images(sortOrder,url)](https://catnap-springboot-sample.herokuapp.com/products/12345/details?fields=name,images(sortOrder,url))
 
 ### Sub-Fields of Arbitrary Depth
 TBD: Add Example
