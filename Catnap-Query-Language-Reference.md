@@ -57,7 +57,7 @@ Url: [https://www.catnap.it/products/12345/details](https://catnap-springboot-sa
 As you can see the response contains information on the identity of the product as well as pricing information and product imagery.
 
 ### Fields
-Field selectors are the simplest form of query parameters in CQL, consisting only of a comma-separated list of field names on the response object.
+Field Selectors are the simplest form of query parameters in CQL, consisting only of a comma-separated list of field names on the response object.
 
      fields={field 1},{field 2},...{field n}
 
@@ -74,7 +74,10 @@ Url: [https://www.catnap.it/products/12345/details?fields=id,name](https://catna
      }
 
 ### Sub-Fields
-TBD: Add Example
+Sub-Field Selectors allow you to select and return fields nested within objects.
+
+#### Example
+In the example below assume that we are only interested in returning the `name` and the `list price` of the product.  As you can see in the data returned from the service, list price is a field named `list` nested within the `prices` object.
 
 ### Sub-Fields of Collections
 TBD: Add Example
