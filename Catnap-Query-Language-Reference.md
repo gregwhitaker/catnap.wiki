@@ -59,9 +59,11 @@ As you can see the response contains information on the identity of the product 
 ### Fields
 Field selectors are the simplest form of query parameters in CQL, consisting only of a comma-separated list of field names on the response object.
 
+#### Example
 In the example below assume that the service is returning the Full Response on top, but you are only interested in the `id` and `name` fields.
 
-#### Partial Response
+In the example below assume that we are only interested in returning the `id` and the `name` of the product.
+
 Url: [https://www.catnap.it/products/12345/details?fields=id,name](https://catnap-springboot-sample.herokuapp.com/products/12345/details?fields=id,name)
 
      { 
