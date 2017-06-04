@@ -73,13 +73,13 @@ Url: [https://www.catnap.it/products/12345/details?fields=id,name](https://catna
        "name": "Product 1"
      }
 
-### Nested Fields
+### Sub-Fields
 TBD: Add Example
 
-### Nested Fields of Collections
+### Sub-Fields of Collections
 TBD: Add Example
 
-### Nested Fields of Arbitrary Depth
+### Sub-Fields of Arbitrary Depth
 TBD: Add Example
 
 ## Expressions
