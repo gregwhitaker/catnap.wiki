@@ -51,7 +51,65 @@ Url: [https://www.catnap.it/products/12345/details](https://catnap-springboot-sa
            "alt": "Product 1",
            "size": "thumbnail"
          }
-       ]
+       ],
+       "inventory": {
+          "online": {
+          "storeId": 999,
+          "storeName": "web",
+          "sizes": [
+            {
+              "size": "S",
+              "count": 23
+            },
+            {
+              "size": "M",
+              "count": 0
+            },
+            {
+              "size": "L",
+              "count": 6
+            }
+          ]
+        },
+        "stores": [
+          {
+            "storeId": 1,
+            "storeName": "store 1",
+            "sizes": [
+              {
+                "size": "S",
+                "count": 6
+              },
+              {
+                "size": "M",
+                "count": 10
+              },
+              {
+                "size": "L",
+                "count": 14
+              }
+            ]
+          },
+          {
+            "storeId": 2,
+            "storeName": "store 2",
+            "sizes": [
+              {
+                "size": "S",
+                "count": 20
+              },
+              {
+                "size": "M",
+                "count": 8
+              },
+              {
+                "size": "L",
+                "count": 3
+              }
+            ]
+          }
+        ]
+      }
      }
 
 As you can see the response contains information on the identity of the product as well as pricing information and product imagery.
