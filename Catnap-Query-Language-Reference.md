@@ -85,6 +85,13 @@ As you can see in the data returned from the service, list price is a field name
 
 Url: [https://www.catnap.it/products/12345/details?fields=name,prices(list)](https://catnap-springboot-sample.herokuapp.com/products/12345/details?fields=name,prices(list))
 
+     {
+       "name" : "Product 1",
+       "prices" : {
+         "list" : "$120.00"
+       }
+     }
+
 ### Sub-Fields of Collections
 TBD: Add Example
 
