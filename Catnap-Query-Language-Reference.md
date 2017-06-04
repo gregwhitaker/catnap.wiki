@@ -74,10 +74,14 @@ Url: [https://www.catnap.it/products/12345/details?fields=id,name](https://catna
      }
 
 ### Sub-Fields
-Sub-Field Selectors allow you to select and return fields nested within objects.
+Sub-Field Selectors allow you to select and return fields nested within objects.  Sub-Fields are specified as a comma separated list within parenthesis that immediately follow the field in which they are nested.
+
+     fields={field 1}({sub-field 1},{sub-field 2},...{sub-field n})
 
 #### Example
-In the example below assume that we are only interested in returning the `name` and the `list price` of the product.  As you can see in the data returned from the service, list price is a field named `list` nested within the `prices` object.
+In the example below assume that we are only interested in returning the name and the list price of the product.  
+
+As you can see in the data returned from the service, list price is a field named `list` nested within the `prices` object.
 
 ### Sub-Fields of Collections
 TBD: Add Example
