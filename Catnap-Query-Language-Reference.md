@@ -28,7 +28,7 @@ Catnap queries are composed of two types of elements:
 Selectors allow you to tell Catnap what fields you are interested in and Catnap will return only those fields in the response. Field selectors are the simplest form of query parameters in CQL, consisting only of a comma-separated list of field names on the response object.
 
 ### Fields
-In the example below assume that the service is returning the Full Representation on top, but you are only interested in the `name` field.
+In the example below assume that the service is returning the Full Representation on top, but you are only interested in the `id` and `name` fields.
 
 #### Full Response
 Url: [https://www.catnap.it/products/12345/details](https://catnap-springboot-sample.herokuapp.com/products/12345/details)
@@ -57,9 +57,10 @@ Url: [https://www.catnap.it/products/12345/details](https://catnap-springboot-sa
      }
 
 #### Partial Response
-Url: [https://www.catnap.it/products/12345/details?fields=name](https://catnap-springboot-sample.herokuapp.com/products/12345/details?fields=name)
+Url: [https://www.catnap.it/products/12345/details?fields=name](https://catnap-springboot-sample.herokuapp.com/products/12345/details?fields=id,name)
 
      { 
+       "id": "12345",
        "name": "Product 1"
      }
 
