@@ -105,13 +105,16 @@ Url: [https://www.catnap.it/products/12345/details?fields=name,images(sortOrder,
 
     {
       "name" : "Product 1",
-      "images" : [ {
-        "sortOrder" : 1,
-        "url" : "https://catnap-springboot-sample.herokuapp.com/12345-primary.png"
-      }, {
-        "sortOrder" : 2,
-        "url" : "https://catnap-springboot-sample.herokuapp.com/12345-thumbnail.png"
-      } ]
+      "images" : [
+        {
+          "sortOrder" : 1,
+          "url" : "https://catnap-springboot-sample.herokuapp.com/12345-primary.png"
+        },
+        {
+          "sortOrder" : 2,
+          "url" : "https://catnap-springboot-sample.herokuapp.com/12345-thumbnail.png"
+        } 
+      ]
     }
 
 ### Sub-Fields of Arbitrary Depth
