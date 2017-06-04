@@ -68,7 +68,7 @@ In the example below assume that we are only interested in returning the `id` an
 
 Url: [https://www.catnap.it/products/12345/details?fields=id,name](https://catnap-springboot-sample.herokuapp.com/products/12345/details?fields=id,name)
 
-     { 
+     {
        "id": "12345",
        "name": "Product 1"
      }
@@ -93,7 +93,15 @@ Url: [https://www.catnap.it/products/12345/details?fields=name,prices(list)](htt
      }
 
 ### Sub-Fields of Collections
-TBD: Add Example
+Just as you can select Sub-Fields within nested objects you can select sub-fields within collections of nested objects.
+
+     fields={field 1}({sub-field 1},{sub-field 2},...{sub-field n})
+
+#### Example
+In the example below assume that we are only interested in returning the `name` of the product and the `sortOrder` and
+`url` of all images within the images collection.
+
+Url: [https://www.catnap.it/products/12345/details?fields=name,images(sortOrder,url)](https://catnap-springboot-sample.herokuapp.com/products/12345/details?fields=name,prices(sortOrder,url))
 
 ### Sub-Fields of Arbitrary Depth
 TBD: Add Example
