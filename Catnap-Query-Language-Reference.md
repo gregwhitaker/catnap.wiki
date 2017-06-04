@@ -61,7 +61,7 @@ Field selectors are the simplest form of query parameters in CQL, consisting onl
 
      fields={field 1},{field 2},...{field n}
 
-Fields are returned in the order they are specified.
+Fields are returned in the order in which they are specified in the query.
 
 #### Example
 In the example below assume that we are only interested in returning the `id` and the `name` of the product.
