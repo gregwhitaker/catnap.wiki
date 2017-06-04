@@ -53,61 +53,61 @@ Url: [https://www.catnap.it/products/12345/details](https://catnap-springboot-sa
          }
        ],
        "inventory": {
-          "online": {
-          "storeId": 999,
-          "storeName": "web",
-          "sizes": [
-            {
-              "size": "S",
-              "count": 23
-            },
-            {
-              "size": "M",
-              "count": 0
-            },
-            {
-              "size": "L",
-              "count": 6
-            }
-          ]
-        },
-        "stores": [
-          {
-            "storeId": 1,
-            "storeName": "store 1",
+         "online": {
+            "storeId": 999,
+            "storeName": "web",
             "sizes": [
               {
                 "size": "S",
+                "count": 23
+              },
+              {
+                "size": "M",
+                "count": 0
+              },
+              {
+                "size": "L",
                 "count": 6
-              },
-              {
-                "size": "M",
-                "count": 10
-              },
-              {
-                "size": "L",
-                "count": 14
               }
             ]
-          },
-          {
-            "storeId": 2,
-            "storeName": "store 2",
-            "sizes": [
-              {
-                "size": "S",
-                "count": 20
-              },
-              {
-                "size": "M",
-                "count": 8
-              },
-              {
-                "size": "L",
-                "count": 3
-              }
-            ]
-          }
+         },
+         "stores": [
+            {
+              "storeId": 1,
+              "storeName": "store 1",
+              "sizes": [
+                {
+                  "size": "S",
+                  "count": 6
+                },
+                {
+                  "size": "M",
+                  "count": 10
+                },
+                {
+                  "size": "L",
+                  "count": 14
+                }
+              ]
+            },
+            {
+              "storeId": 2,
+              "storeName": "store 2",
+              "sizes": [
+                {
+                  "size": "S",
+                  "count": 20
+                },
+                {
+                  "size": "M",
+                  "count": 8
+                },
+                {
+                  "size": "L",
+                  "count": 3
+                }
+              ]
+            }
         ]
       }
      }
