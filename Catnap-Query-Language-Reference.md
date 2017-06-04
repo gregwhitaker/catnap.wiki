@@ -27,9 +27,8 @@ Catnap queries are composed of two types of elements:
 ## Selectors
 Selectors allow you to tell Catnap what fields you are interested in and Catnap will return only those fields in the response.
 
-For all of the examples below, let's assume that we have a product information service for an e-commerce site that returns the following Full Representation of a product we offer for sale.
+For all of the examples below, let's assume that we have a product information service for an e-commerce site that returns the following data for a product we offer for sale.
 
-#### Full Response
 Url: [https://www.catnap.it/products/12345/details](https://catnap-springboot-sample.herokuapp.com/products/12345/details)
 
      {
