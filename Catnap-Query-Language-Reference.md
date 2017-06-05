@@ -239,12 +239,14 @@ Url: [https://www.catnap.it/products/12345/details?fields=name,images[sortOrder=
 
     {
       "name" : "Product 1",
-      "images" : [ {
-        "sortOrder" : 1,
-        "url" : "https://catnap-springboot-sample.herokuapp.com/12345-primary.png",
-        "alt" : "Product 1",
-        "size" : "primary"
-      } ]
+      "images" : [
+        {
+          "sortOrder" : 1,
+          "url" : "https://catnap-springboot-sample.herokuapp.com/12345-primary.png",
+          "alt" : "Product 1",
+          "size" : "primary"
+        }
+      ]
     }
 
 #### Selecting Item and Field in Collection Based on Field Value
@@ -254,9 +256,11 @@ Url: [https://www.catnap.it/products/12345/details?fields=name,images(url)[sortO
 
     {
       "name" : "Product 1",
-      "images" : [ {
-        "url" : "https://catnap-springboot-sample.herokuapp.com/12345-thumbnail.png"
-      } ]
+      "images" : [
+        {
+          "url" : "https://catnap-springboot-sample.herokuapp.com/12345-thumbnail.png"
+        }
+      ]
     }
 
 ### Logical
