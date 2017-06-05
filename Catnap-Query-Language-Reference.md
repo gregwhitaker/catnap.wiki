@@ -236,9 +236,26 @@ Catnap is smart about types and will attempt to convert the value you supply in 
 
 Url: [https://www.catnap.it/products/12345/details?fields=name,images[sortOrder=1]](https://catnap-springboot-sample.herokuapp.com/products/12345/details?fields=name,images[sortOrder=1])
 
+    {
+      "name" : "Product 1",
+      "images" : [ {
+        "sortOrder" : 1,
+        "url" : "https://catnap-springboot-sample.herokuapp.com/12345-primary.png",
+        "alt" : "Product 1",
+        "size" : "primary"
+      } ]
+    }
+
 #### Selecting Item and Field in Collection Based on Field Value
 
 Url: [https://www.catnap.it/products/12345/details?fields=name,images(url)[sortOrder=1]](https://catnap-springboot-sample.herokuapp.com/products/12345/details?fields=name,images(url)[sortOrder=1])
+
+    {
+      "name" : "Product 1",
+      "images" : [ {
+        "url" : "https://catnap-springboot-sample.herokuapp.com/12345-primary.png"
+      } ]
+    }
 
 ### Logical
 *The logical operators "and", "or", and "not" will be available in a future release of Catnap.*
