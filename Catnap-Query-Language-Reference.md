@@ -233,6 +233,7 @@ Catnap is smart about types and will attempt to convert the value you supply in 
   * Valid "false" boolean values are: false, F, and 0
 
 #### Selecting Item in Collection Based on Field Value
+In the example below assume that we are only interested in returning the `name` of the product and all of the images within the image collection that have a `sortOrder` equal to `1`.
 
 Url: [https://www.catnap.it/products/12345/details?fields=name,images[sortOrder=1]](https://catnap-springboot-sample.herokuapp.com/products/12345/details?fields=name,images[sortOrder=1])
 
@@ -247,8 +248,9 @@ Url: [https://www.catnap.it/products/12345/details?fields=name,images[sortOrder=
     }
 
 #### Selecting Item and Field in Collection Based on Field Value
+In the example below assume that we are only interested in returning the `name` of the product and the `url` of all of the images within the image collection that have a `sortOrder` greater than `1`.
 
-Url: [https://www.catnap.it/products/12345/details?fields=name,images(url)[sortOrder=1]](https://catnap-springboot-sample.herokuapp.com/products/12345/details?fields=name,images(url)[sortOrder=1])
+Url: [https://www.catnap.it/products/12345/details?fields=name,images(url)[sortOrder=1]](https://catnap-springboot-sample.herokuapp.com/products/12345/details?fields=name,images(url)[sortOrder>1])
 
     {
       "name" : "Product 1",
