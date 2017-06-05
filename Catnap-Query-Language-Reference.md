@@ -151,7 +151,7 @@ Url: [https://www.catnap.it/products/12345/details?fields=name,prices(list)](htt
      }
 
 ### Sub-Fields of Collections
-Just as you can select Sub-Fields within nested objects you can select sub-fields within collections of nested objects.
+Just as you can select Sub-Fields within nested objects, you can select sub-fields within collections of nested objects.
 
      fields={field 1}({sub-field 1},{sub-field 2},...{sub-field n})
 
