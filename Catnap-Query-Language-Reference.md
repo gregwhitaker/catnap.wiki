@@ -263,5 +263,9 @@ Url: [https://www.catnap.it/products/12345/details?fields=name,images(url)[sortO
       ]
     }
 
+#### Selecting Item and Nested Field in Collection Based on Field Value
+
+Url: [https://www.catnap.it/products/12345/details?fields=name,images(url,alt[sortOrder=1])](https://catnap-springboot-sample.herokuapp.com/products/12345/details?fields=name,images(url,alt[sortOrder=1]))
+
 ### Logical
 *The logical operators "and", "or", and "not" will be available in a future release of Catnap.*
