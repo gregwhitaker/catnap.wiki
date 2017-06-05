@@ -264,8 +264,22 @@ Url: [https://www.catnap.it/products/12345/details?fields=name,images(url)[sortO
     }
 
 #### Selecting Item and Nested Field in Collection Based on Field Value
+In the example below assume that we are only interested in returning the `name` of the product and the `url` of all of the images within the image collection, but if the image has a `sortOrder` equal to `1` we would also like to return the `alt` text.
 
 Url: [https://www.catnap.it/products/12345/details?fields=name,images(url,alt[sortOrder=1])](https://catnap-springboot-sample.herokuapp.com/products/12345/details?fields=name,images(url,alt[sortOrder=1]))
+
+    {
+      "name" : "Product 1",
+      "images" : [
+        {
+          "url" : "https://catnap-springboot-sample.herokuapp.com/12345-primary.png",
+          "alt" : "Product 1"
+        },
+        {
+          "url" : "https://catnap-springboot-sample.herokuapp.com/12345-thumbnail.png"
+        }
+      ]
+    }
 
 ### Logical
 *The logical operators "and", "or", and "not" will be available in a future release of Catnap.*
