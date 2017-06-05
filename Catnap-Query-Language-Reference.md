@@ -189,16 +189,20 @@ Url: [https://www.catnap.it/products/12345/details?fields=name,inventory(online(
       "name" : "Product 1",
       "inventory" : {
         "online" : {
-          "sizes" : [ {
-            "size" : "S",
-            "count" : 23
-          }, {
-            "size" : "M",
-            "count" : 0
-          }, {
-            "size" : "L",
-            "count" : 6
-          } ]
+          "sizes" : [
+            {
+              "size" : "S",
+              "count" : 23
+            },
+            {
+              "size" : "M",
+              "count" : 0
+            },
+            {
+              "size" : "L",
+              "count" : 6
+            }
+          ]
         }
       }
     }
