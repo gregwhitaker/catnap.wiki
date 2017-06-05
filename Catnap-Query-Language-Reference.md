@@ -223,5 +223,14 @@ The equality expressions give you the ability to only select fields in the event
 | <= | *{field}*<=*{value}* | Return the selection if field's value is less than or equal to value. |
 | >= | *{field}*>=*{value}* | Return the selection if field's value is greater than or equal to value. |
 
+#### Type Conversion
+Catnap is smart about types and will attempt to convert the value you supply in an expression to the same type as the field before evaluating the expression.
+
+  Special Cases:
+
+  * Strings are compared alphabetically
+  * Valid "true" boolean values are: true, T, and 1
+  * Valid "false" boolean values are: false, F, and 0
+
 ### Logical
 *The logical operators "and", "or", and "not" will be available in a future release of Catnap.*
