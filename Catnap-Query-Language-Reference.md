@@ -255,7 +255,7 @@ Url: [https://www.catnap.it/products/12345/details?fields=name,images(url)[sortO
     {
       "name" : "Product 1",
       "images" : [ {
-        "url" : "https://catnap-springboot-sample.herokuapp.com/12345-primary.png"
+        "url" : "https://catnap-springboot-sample.herokuapp.com/12345-thumbnail.png"
       } ]
     }
 
