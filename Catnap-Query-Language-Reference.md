@@ -181,6 +181,27 @@ Sub-Field selectors support selecting fields at arbitrary depths within an objec
     fields={field 1}({sub-field 1}({sub-sub-field1},...{sub-sub-fieldn}))
 
 #### Example
+In the example below assume that we are only interested in returning the `name` of the product and `sizes` information for `online` inventory.
+
+Url: [https://www.catnap.it/products/12345/details?fields=name,inventory(online(sizes))](https://catnap-springboot-sample.herokuapp.com/products/12345/details?fields=name,inventory(online(sizes)))
+
+    {
+      "name" : "Product 1",
+      "inventory" : {
+        "online" : {
+          "sizes" : [ {
+            "size" : "S",
+            "count" : 23
+          }, {
+            "size" : "M",
+            "count" : 0
+          }, {
+            "size" : "L",
+            "count" : 6
+          } ]
+        }
+      }
+    }
 
 ## Expressions
 You can use expressions with fields or sub-fields. The condition must evaluate to true for the selected field to be included in the results. If there is no field condition, then all fields of the selected type are included. Expressions are always nested within square brackets.
