@@ -232,5 +232,9 @@ Catnap is smart about types and will attempt to convert the value you supply in 
   * Valid "true" boolean values are: true, T, and 1
   * Valid "false" boolean values are: false, F, and 0
 
+#### Selecting Item in Collection Based on Field Value
+
+#### Selecting Item and Field in Collection Based on Field Value
+
 ### Logical
 *The logical operators "and", "or", and "not" will be available in a future release of Catnap.*
