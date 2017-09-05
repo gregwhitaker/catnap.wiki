@@ -1,1 +1,1 @@
-Test
+This documentation is currently a work in progress. Until it is complete, please refer to the [Example Projects](https://github.com/gregwhitaker/catnap/tree/master/catnap-examples) for info on configuring Catnap for your chosen web framework.
