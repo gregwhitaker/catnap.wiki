@@ -112,7 +112,7 @@ Url: [https://www.catnap.it/products/12345/details](https://catnap-springboot-sa
       }
      }
 
-As you can see the response contains information on the identity of the product as well as pricing information, product imagery, and inventory counts.
+As you can see, the response contains information on the identity of the product as well as pricing information, product imagery, and inventory counts.
 
 ### Fields
 Field Selectors are the simplest form of query parameters in CQL, consisting only of a comma-separated list of field names on the response object.
